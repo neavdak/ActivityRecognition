@@ -41,7 +41,7 @@ This app is designed to help researchers and developers collect high-quality sen
 
 1.  **Clone the repo**:
     ```bash
-    git clone https://github.com/yourusername/activity-recognition.git
+    git clone https://github.com/neavdak/ActivityRecognition.git
     ```
 2.  **Open in Android Studio**:
     *   Select the project folder.
